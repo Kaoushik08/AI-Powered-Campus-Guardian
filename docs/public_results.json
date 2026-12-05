@@ -1,0 +1,221 @@
+{
+  "unit": "clip-level event presence",
+  "results": [
+    {
+      "video": "crop-adl-01.avi",
+      "frames": 150,
+      "processing_fps": 9.09,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-02.avi",
+      "frames": 180,
+      "processing_fps": 7.73,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-03.avi",
+      "frames": 180,
+      "processing_fps": 8.13,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-04.avi",
+      "frames": 150,
+      "processing_fps": 8.58,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-05.avi",
+      "frames": 180,
+      "processing_fps": 8.01,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-06.avi",
+      "frames": 230,
+      "processing_fps": 8.91,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-07.avi",
+      "frames": 180,
+      "processing_fps": 8.33,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-adl-08.avi",
+      "frames": 180,
+      "processing_fps": 7.52,
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-fall-01.avi",
+      "frames": 160,
+      "processing_fps": 8.78,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 3.667
+      }
+    },
+    {
+      "video": "crop-fall-02.avi",
+      "frames": 110,
+      "processing_fps": 9.08,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 2.533
+      }
+    },
+    {
+      "video": "crop-fall-03.avi",
+      "frames": 215,
+      "processing_fps": 8.56,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 6.4
+      }
+    },
+    {
+      "video": "crop-fall-04.avi",
+      "frames": 96,
+      "processing_fps": 9.83,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 1.5
+      }
+    },
+    {
+      "video": "crop-fall-05.avi",
+      "frames": 151,
+      "processing_fps": 10.49,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {}
+    },
+    {
+      "video": "crop-fall-06.avi",
+      "frames": 100,
+      "processing_fps": 9.19,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 1.767
+      }
+    },
+    {
+      "video": "crop-fall-07.avi",
+      "frames": 156,
+      "processing_fps": 9.96,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 3.633
+      }
+    },
+    {
+      "video": "crop-fall-08.avi",
+      "frames": 91,
+      "processing_fps": 9.81,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "first_alert_seconds": {
+        "3": 2.067
+      }
+    }
+  ],
+  "scores": {
+    "Crowd": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "Restricted zone": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "Possible fall": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333
+    }
+  }
+}

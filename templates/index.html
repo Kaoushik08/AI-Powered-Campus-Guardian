@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus Guardian · PMIST</title><link rel="stylesheet" href="/static/dashboard.css"><script defer src="/static/dashboard.js"></script></head>
+<body><header><div class="brand"><b class="mark">CG</b><strong>Campus Guardian</strong></div><span>PMIST &nbsp; / &nbsp; Campus safety</span></header>
+<main><div class="intro"><div><small>OPERATIONS</small><h1>Camera monitor</h1></div><b id="phase" role="status">Connecting</b></div>
+<div class="layout"><section class="viewer"><div class="title"><h2 id="source">Source</h2><span id="device"></span></div>
+<canvas tabindex="0" id="frame" width="800" height="450" aria-label="Camera preview and restricted zone calibration"></canvas>
+<div class="transport"><button id="start">Start monitoring</button><button id="stop" class="quiet">Stop</button><button id="open" class="quiet">Reopen source</button><span id="clock"></span></div></section>
+<aside><h2>Calibration</h2><p>On the preview, select two opposite corners of the restricted rectangle.</p>
+<label for="limit">Crowd threshold</label><input id="limit" type="number" min="1" max="200" value="5">
+<div class="controls"><button class="quiet" id="draw">Draw zone</button><button class="quiet" id="clear">Clear</button></div>
+<button id="save">Save calibration</button><p id="hint" aria-live="polite"></p></aside></div>
+<div id="message" role="alert"></div>
+<section class="stats"><div><small>PEOPLE IN FRAME</small><strong id="count">—</strong></div><div><small>HIGHEST PRIORITY</small><strong id="event">—</strong></div><div><small>RULE SCORE</small><strong id="score">—</strong></div><div><small>SESSION ALERTS</small><strong id="total">0</strong></div></section>
+<section class="log"><div class="title"><h2>Incident log</h2><a href="/alerts.csv" download>Export CSV ↓</a></div><div class="scroll"><table><thead><tr><th>Source time</th><th>Event</th><th>Track</th><th>People</th><th>Priority</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main></body></html>
